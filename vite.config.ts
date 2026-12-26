@@ -3,7 +3,10 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+  base: '/',
+
   plugins: [react(), tailwindcss()],
+
   build: {
     rollupOptions: {
       output: {
@@ -15,9 +18,9 @@ export default defineConfig({
       },
     },
   },
+
   server: {
     watch: {
-      // Avoid EBUSY errors from OneDrive or externally locked binary files in workspace root
       ignored: ['**/*.pdf', '**/*.jpg', '**/*.jpeg', '**/*.png', '**/*.webp'],
     },
   },
