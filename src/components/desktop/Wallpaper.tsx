@@ -6,7 +6,7 @@ export function Wallpaper() {
     >
       {/* Bespoke Tadao Ando cast-concrete gallery render */}
       <img
-        src="/wallpaper-studio.jpg"
+        src={`${import.meta.env?.BASE_URL ?? '/'}wallpaper-studio.jpg`}
         alt=""
         className="h-full w-full object-cover object-center"
         draggable={false}

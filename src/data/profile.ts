@@ -70,7 +70,7 @@ export const PROFILE: ProfileConfig = {
       url: 'https://leetcode.com/u/bsarthak4u/',
     },
   ],
-  resume: '/SARTHAK%20CV%20SWE.pdf',
+  resume: `${import.meta.env?.BASE_URL ?? '/'}SARTHAK%20CV%20SWE.pdf`,
 };
 
 /**
