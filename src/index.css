@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --studio-ivory: #ece8e0;
+    --studio-paper: #f6f3ed;
+    --studio-paper-muted: #e6e1d7;
+    --studio-stone: #cfc9be;
+    --studio-stone-dark: #b6afa2;
+    --studio-graphite: #151618;
+    --studio-graphite-2: #1f2124;
+    --studio-graphite-3: #2a2d32;
+    --studio-ink: #161719;
+    --studio-ink-muted: #5a5751;
+    --studio-ink-soft: #7f7a71;
+    --studio-accent: #d95427;
+    --studio-accent-hover: #be441c;
+    --studio-accent-soft: rgba(217, 84, 39, 0.12);
+    --studio-border: rgba(22, 23, 25, 0.16);
+    --studio-border-strong: rgba(22, 23, 25, 0.28);
+    --studio-border-dark: rgba(246, 243, 237, 0.14);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #101821;
+    color: #D9C9A9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Architectural paper grid accent */
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(22, 23, 25, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 23, 25, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.studio-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(246, 243, 237, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(246, 243, 237, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Crisp custom scrollbars */
+.os-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.os-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.os-scroll::-webkit-scrollbar-thumb {
+  background: rgba(22, 23, 25, 0.22);
+}
+
+.os-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 23, 25, 0.38);
+}
+
+.os-scroll-dark::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.os-scroll-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.os-scroll-dark::-webkit-scrollbar-thumb {
+  background: rgba(246, 243, 237, 0.18);
+}
+
+.os-scroll-dark::-webkit-scrollbar-thumb:hover {
+  background: rgba(246, 243, 237, 0.34);
+}
+
+.voxel-dark-console :is([class~="bg-[#f6f3ed]"], [class~="bg-[#f4f0e8]"], [class~="bg-[#f2eee6]"]) {
+  background-color: #101821;
+}
+
+.voxel-dark-console :is([class~="bg-[#fbf9f4]"], [class~="bg-[#f8f6f1]"], [class~="bg-[#f7f4ed]"], [class~="bg-white"]) {
+  background-color: #16212e;
+}
+
+.voxel-dark-console :is([class~="bg-[#eae5db]"], [class~="bg-[#ece7dd]"], [class~="bg-[#161719]/10"], [class~="bg-[#161719]/8"]) {
+  background-color: #1b2838;
+}
+
+.voxel-dark-console :is([class~="bg-[#161719]"], [class~="bg-[#151618]"]) {
+  background-color: #203042;
+}
+
+.voxel-dark-console :is([class~="text-[#161719]"], [class~="text-[#2b2a27]"]) {
+  color: #D9C9A9;
+}
+
+.voxel-dark-console :is([class~="text-[#3a3833]"], [class~="text-[#4a4741]"], [class~="text-[#4b4842]"]) {
+  color: #b8c3ce;
+}
+
+.voxel-dark-console :is([class~="text-[#5a5751]"], [class~="text-[#6d6960]"], [class~="text-[#7a756c]"], [class~="text-[#8c877c]"]) {
+  color: #8d9baa;
+}
+
+.voxel-dark-console :is([class~="text-[#d95427]"], [class~="text-[#9b2f0b]"]) {
+  color: #E88745;
+}
+
+.voxel-dark-console [class~="text-[#0f766e]"] {
+  color: #5cd0c3;
+}
+
+.voxel-dark-console :is([class~="text-[#b45309]"], [class~="text-[#92400e]"]) {
+  color: #f0b45a;
+}
+
+.voxel-dark-console :is([class~="text-[#b91c1c]"], [class~="text-[#991b1b]"]) {
+  color: #f07b7b;
+}
+
+.voxel-dark-console [class~="text-[#2563eb]"] {
+  color: #7eb6ff;
+}
+
+.voxel-dark-console :is([class~="text-[#f6f3ed]"], [class~="text-[#ece8e0]"]) {
+  color: #D9C9A9;
+}
+
+.voxel-dark-console :is([class~="border-[#161719]"], [class~="border-[#161719]/40"], [class~="border-[#161719]/35"], [class~="border-[#161719]/30"], [class~="border-[#161719]/25"], [class~="border-[#161719]/20"], [class~="border-[#161719]/15"], [class~="border-[#161719]/10"]) {
+  border-color: #273747;
+}
+
+.voxel-dark-console [class~="border-[#d95427]"] {
+  border-color: #E88745;
+}
+
+.voxel-dark-console :is(input, textarea, select) {
+  background-color: #101821;
+  color: #D9C9A9;
+  border-color: #273747;
+}
+
+.voxel-dark-console .react-flow__controls-button {
+  background-color: #16212e;
+  color: #D9C9A9;
+  border-bottom-color: #273747;
+  fill: #D9C9A9;
+}
+
+.voxel-dark-console .react-flow__controls-button:hover {
+  background-color: #203042;
+  color: #E88745;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

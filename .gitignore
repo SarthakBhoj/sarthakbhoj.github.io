@@ -1,0 +1,48 @@
+# Dependencies & package manager caches
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# Production build & Vite caches
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor & OS metadata
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local prompt specs, design reference screenshots, and portrait reference photos (kept locally only)
+/Sarthak_OS_*.md
+/Screenshot *.png
+/IMG_*.jpg
+/Snapchat-*.jpg
+/file_*.png
